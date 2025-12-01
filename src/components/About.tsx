@@ -3,7 +3,7 @@ import { GraduationCap, Code, Database, Brain } from "lucide-react";
 const About = () => {
   const highlights = [
     {
-      
+      //my name is sankumba
       icon: <GraduationCap className="h-8 w-8 text-primary" />,
       title: "Education",
       description: "Final-year Computer Science student with a foundation in Electromechanical Engineering"
